@@ -1,0 +1,55 @@
+# Influencer Reply Skill - Brand Configuration
+# Brand-specific values only. Workflow policy lives in policy-config.yaml.
+
+brand:
+  name: "TapVid"                        # Product name shown in emails
+  company: "SigmaZ AI"                  # Company name
+  category: "AI video creation tool"
+  product_description: >
+    An AI video creation tool built for educational explainers, product demos,
+    and information-driven content. Built on the same core technology as CuFlow
+    (cuflow.ai), a successful student productivity platform.
+  product_description_short: "an AI video creation tool for educational explainers, product demos, and information-driven short-form content"
+  website: "tapvid.ai"
+  beta_available: true                  # Whether a beta/trial invite can be offered
+
+contact:
+  name: "Maylee"
+  title: "KOL Manager"
+  whatsapp: "+1 208-281-6848"           # Used when moving to WhatsApp
+  email: "maylee.zhang@sigmatrx.ai"
+
+program:
+  name: "Ambassador Program"
+  deliverables: "roughly 10-20 short-form videos per month"
+  platforms:
+    - "TikTok"
+    - "Instagram"
+    - "YouTube"                         # Add or remove platforms as needed
+  account_options: "creator's existing account or a fresh one we provide"
+  placement: "tag @TapVid or place our direct link in bio"
+  compensation_display: "$15-30 per video"   # Shown only when pressed; draw floor first
+  perks:
+    - "unlimited platform credits for personal use"
+    - "early access to new features"
+  content_kickoff: "July"              # First round launch month; used in WhatsApp handoff
+  ambassador_spots: "limited"          # Urgency framing — "limited spots this round"
+
+payment_methods:
+  - "bank transfer"
+  - "Alipay"
+  - "WeChat"
+  - "USDT"
+
+data:
+  outreach_csv: ""                       # Optional path to outreach CSV
+  tracker_file: ""                       # Optional path to CRM/tracking CSV or Excel
+  required_creator_fields:
+    - "name"
+    - "username"
+    - "platform"
+    - "region"
+    - "followers"
+    - "profile_url"
+    - "recipients"
+    - "niche"

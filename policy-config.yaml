@@ -1,0 +1,102 @@
+# Influencer Reply Skill - Policy Configuration
+# Reusable workflow rules. Keep brand-specific copy in brand-config.yaml.
+
+exclusions:
+  regions:
+    - "IN"
+  region_aliases:
+    IN:
+      - "India"
+      - "Indian"
+
+negotiation:
+  never_volunteer_rate_first: true
+  reveal_rate_only_when_pressed: true
+  rate_floor_question: "What floor are you working with for ongoing monthly content?"
+  whatsapp_trigger: "once price direction or interest is agreed"
+  no_video_calls: true
+  no_unapproved_commitments: true
+  leverage_framing:
+    - "long-term ongoing collaboration, not a one-off"
+    - "monthly volume stacks faster than per-video rate implies"
+    - "limited ambassador spots this round"
+  preferred_next_steps:
+    - "beta invite"
+    - "rate floor"
+    - "manager email"
+    - "usage add-on rate"
+    - "WhatsApp handoff"
+  scope_adjustment_options:
+    - "reduce content volume"
+    - "start with beta/product-led collaboration"
+    - "separate organic deliverables from paid usage rights"
+    - "move paid amplification rights to a later add-on"
+    - "add commission only after attribution and payout rules are clear"
+
+rights:
+  usage_rights_default: "organic reposting only unless separately approved"
+  whitelisting_default: "not included unless separately negotiated"
+  exclusivity_default: "none unless separately negotiated"
+  paid_usage_default: "not included in base ambassador structure"
+  showcase_default: "requires consent and attribution preference"
+  approval_default: "light review for factual accuracy and brand safety, not script control"
+
+compliance:
+  disclosure_default: "creator must use clear sponsored disclosure when content is paid"
+  affiliate_disclosure_required: true
+  legal_advice_disclaimer: true
+  acceptable_disclosures:
+    - "#ad"
+    - "#sponsored"
+    - "paid partnership tool"
+    - "clear verbal disclosure"
+
+tracking:
+  utm_source: "influencer"
+  utm_medium: "ambassador"
+  utm_campaign: "tapvid_ambassador"
+  utm_content_format: "[username]_[platform]"
+  creator_code_format: "tapvid_[username]"
+  ga4_events:
+    - "sign_up"
+    - "purchase"
+    - "creator_code_used"
+  affiliate_hybrid:
+    enabled_by_default: false
+    cookie_duration_days: 60
+    payout_threshold: ""
+    brand_bidding_allowed: false
+    disclosure_required: true
+
+pipeline:
+  stages:
+    - "Contacted"
+    - "Responded"
+    - "Trial/Beta"
+    - "Negotiating"
+    - "WhatsApp"
+    - "Confirmed"
+    - "Waitlist"
+    - "Close"
+  recommended_tracker_fields:
+    - "stage"
+    - "quoted_rate"
+    - "rate_basis"
+    - "next_action"
+    - "next_action_date"
+    - "rights_status"
+    - "tracking_status"
+    - "partnership_mode"
+    - "promo_code"
+    - "utm_url"
+    - "disclosure_status"
+    - "manager_email"
+    - "whatsapp"
+    - "last_reply_date"
+    - "close_reason"
+    - "notes"
+
+reactivation:
+  day_7: "product update, one new feature"
+  day_14: "strong creator case study"
+  day_30: "new campaign round invite"
